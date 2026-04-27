@@ -91,7 +91,7 @@ insurance-ai-system/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/insurance-ai-system.git
+git clone https://github.com/heroa-dev/insurance-ai-system.git
 cd insurance-ai-system
 ```
 
