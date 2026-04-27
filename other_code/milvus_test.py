@@ -14,7 +14,7 @@ from rich.prompt import Prompt
 
 import os
 from dotenv import load_dotenv
-
+# load env file
 load_dotenv()
 
 GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY")
