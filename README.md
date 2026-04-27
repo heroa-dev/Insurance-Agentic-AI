@@ -180,11 +180,6 @@ streamlit run insurance_agents_main.py
 ## 📜 License
 
 Distributed under the MIT License.
-## 📧 Contact
-
-Project Maintainer - Sam Joe Silvano Putti  
-
-Project Link: [https://github.com/SamJoeSilvano/Insurance-Agentic-AI](https://github.com/SamJoeSilvano/Insurance-Agentic-AI)
 
 ---
 
