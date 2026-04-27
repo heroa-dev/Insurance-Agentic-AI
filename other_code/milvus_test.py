@@ -32,7 +32,7 @@ local_pdf_knowledge_base = PDFKnowledgeBase(
     ),
     chunking_strategy=DocumentChunking(),
 )
-
+#url pdf knowledge base
 url_pdf_knowledge_base = PDFUrlKnowledgeBase(
     urls=["https://www.iii.org/sites/default/files/docs/pdf/Insurance_Handbook_20103.pdf"],
     vector_db=Milvus(
